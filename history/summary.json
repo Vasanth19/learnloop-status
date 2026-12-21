@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 256,
-    "timeDay": 169,
-    "timeWeek": 309,
-    "timeMonth": 247,
-    "timeYear": 256,
+    "time": 257,
+    "timeDay": 386,
+    "timeWeek": 326,
+    "timeMonth": 253,
+    "timeYear": 257,
     "dailyMinutesDown": {}
   },
   {
@@ -23,16 +23,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/backend-production-f52b.up.railway.app.ico",
     "slug": "backend-health",
     "status": "up",
-    "uptime": "99.98%",
+    "uptime": "99.99%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.98%",
-    "time": 303,
-    "timeDay": 113,
-    "timeWeek": 128,
-    "timeMonth": 124,
-    "timeYear": 303,
+    "uptimeYear": "99.99%",
+    "time": 302,
+    "timeDay": 184,
+    "timeWeek": 125,
+    "timeMonth": 127,
+    "timeYear": 302,
     "dailyMinutesDown": {
       "2026-06-19": 46
     }
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 606,
-    "timeDay": 169,
-    "timeWeek": 442,
-    "timeMonth": 382,
-    "timeYear": 606,
+    "time": 604,
+    "timeDay": 254,
+    "timeWeek": 440,
+    "timeMonth": 370,
+    "timeYear": 604,
     "dailyMinutesDown": {
       "2026-06-19": 45
     }
