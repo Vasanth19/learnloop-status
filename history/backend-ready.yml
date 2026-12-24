@@ -1,7 +1,7 @@
 url: https://backend-production-f52b.up.railway.app/health/ready
 status: up
 code: 200
-responseTime: 551
-lastUpdated: 2026-12-23T03:02:34.174Z
+responseTime: 107
+lastUpdated: 2026-12-24T02:59:25.763Z
 startTime: 2026-05-23T21:37:41.578Z
 generator: Upptime <https://github.com/upptime/upptime>
